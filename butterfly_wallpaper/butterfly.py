@@ -154,7 +154,7 @@ def bpos(t, xmax):
     e = math.sin(math.pi * sp) ** 2
     xr = min(0.70 * xmax, 1.35)
     ox = xr * math.sin(TAU * sp) + 0.25 * xr * math.sin(2 * TAU * sp)
-    oy = -0.62 * math.sin(math.pi * sp) + 0.18 * math.sin(3 * TAU * sp)
+    oy = -0.40 * math.sin(math.pi * sp) + 0.15 * math.sin(3 * TAU * sp)
     bob = 0.022 * math.sin(W(160) * t + 1.0) * math.sqrt(e)
     return hx + e * ox, hy + e * oy + bob, e, sp
 
